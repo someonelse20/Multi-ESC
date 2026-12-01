@@ -16,3 +16,16 @@ A custom drone ESC to control four brushless motors at once. It also provides 3.
 ## BOM
 The BOM is located in production/BOM.csv and production/DigiKeyBOM.csv for ordering the parts from DikiKey. Alternatively the DigiKey BOM can be found [here](https://www.digikey.com/en/mylists/list/6IF22QFQMQ)
 
+| Item                   | Price    | Notes                                    |
+|------------------------|----------|------------------------------------------|
+| DigiKey Parts          |  108.50  | -                                        |
+| DigiKey Shipping       |  8.49    | UPS Ground                               | 
+| DigiKey Tax/Tarrif     | ~28.59   | Estimate                                 | 
+| JLCPCB PCB Fabrication |  32.90   | Includes Engineering Fee for large board |
+| JLCPCB PCB Stencil     |  3.10    | -                                        |
+| JLCPCB Shipping        | ~13.70   | Global Standard Direct Line, Estimate    |
+
+### Total: ~$195.28
+
+A margin of error should be used to give a total of $200-210.
+
